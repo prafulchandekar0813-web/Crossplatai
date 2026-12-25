@@ -6,8 +6,8 @@ cryptography>=42
 # Optional: indexing DOCX / PPTX / XLSX and better PDF extraction in the knowledge base
 # docling>=2.0
 # Tests
-# pytest>=8
-# pytest-asyncio>=0.23
+pytest>=8
+pytest-asyncio>=0.23
 Pillow>=10.0
 # Approximate location of addresses in Admin > Security (also needs the free GeoLite2-City.mmdb file from MaxMind at data/GeoLite2-City.mmdb or GEOIP_DB)
 maxminddb>=2.5
