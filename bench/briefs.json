@@ -1,0 +1,12 @@
+[
+  {"id": "cafe", "name": "Café ordering", "prompt": "Build an app for my café, Bean & Leaf: a menu with photos and prices, a cart, pickup time slots and an owner admin to change the menu and see orders."},
+  {"id": "salon", "name": "Salon booking", "prompt": "Build a booking app for a hair and beauty salon: services with prices, choose a stylist and a time, customers sign in, and the owner manages bookings and staff."},
+  {"id": "gym", "name": "Gym memberships", "prompt": "Build an app for a gym: membership plans, class timetable with booking, member sign-in and an admin where I can give a member a free month or block them."},
+  {"id": "b2b", "name": "B2B wholesale marketplace", "prompt": "Build a B2B wholesale ordering app for restaurants, like Hyperpure: catalogue with bulk price tiers, minimum order value, delivery slots, reorder, and an admin for products, orders and coupons."},
+  {"id": "clinic", "name": "Clinic appointments", "prompt": "Build an appointment app for a small clinic: doctors, available slots, patient sign-in, booking and cancelling, and a reception admin. No medical advice in the app."},
+  {"id": "school", "name": "Tuition classes", "prompt": "Build an app for a tuition centre: courses, batches with timings, student enquiry form, fee plans and an admin to manage students and enquiries."},
+  {"id": "store", "name": "Fashion store", "prompt": "Build an online store for a small fashion brand: product pages with sizes, cart, coupon code at checkout, orders and an admin for products and stock."},
+  {"id": "events", "name": "Event tickets", "prompt": "Build an app to sell tickets for local events: event list, ticket types, a buy flow, a ticket list per user and an admin that shows sales."},
+  {"id": "tracker", "name": "Expense tracker", "prompt": "Build a simple personal expense tracker app: add expenses with categories, monthly totals, a chart and export. Sign in per user."},
+  {"id": "portfolio", "name": "Photographer portfolio", "prompt": "Build a portfolio site for a wedding photographer: galleries, packages with prices, a contact and booking-enquiry form, and an admin to add photos and read enquiries."}
+]
