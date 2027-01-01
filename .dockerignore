@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+workspace_storage/
+data/
+*.zip
+.git/
+node_modules/

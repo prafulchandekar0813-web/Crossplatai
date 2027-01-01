@@ -1,0 +1,18 @@
+# Versions below are the ones the test suite passes with. Upgrade them on purpose (run the tests), never by accident.
+fastapi==0.165.0
+starlette==1.7.0
+pydantic==2.13.5
+uvicorn==0.54.0
+httpx==0.29.0
+pypdf==6.17.0
+cryptography==50.0.1
+# Optional: indexing DOCX / PPTX / XLSX and better PDF extraction in the knowledge base
+# docling>=2.0
+# Tests
+# pytest==9.1.1
+# pytest-asyncio==1.5.0
+Pillow==12.3.0
+# Approximate location of addresses in Admin > Security (also needs the free GeoLite2-City.mmdb file from MaxMind at data/GeoLite2-City.mmdb or GEOIP_DB)
+maxminddb==2.8.2
+# Lets the assistant look at the screens it builds (needs Chromium: the Dockerfile installs it)
+playwright==1.63.0
