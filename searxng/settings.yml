@@ -1,10 +1,40 @@
-# Minimal private SearXNG for Agent Workbench: JSON output on, no bot limiter (only your server talks to it).
 use_default_settings: true
+
 server:
   limiter: false
   public_instance: false
-  # secret_key comes from the SEARXNG_SECRET environment variable
+  image_proxy: false
+  secret_key: "replace_with_a_long_random_hex_string"
+
 search:
+  safe_search: 0
   formats:
     - html
     - json
+
+outgoing:
+  request_timeout: 6
+  max_request_timeout: 15
+  extra_proxy_timeout: 5
+  enable_http2: false
+  proxies:
+    all://:
+      - socks5h://calhuqhf-rotate:nc18c9w4ava3@p.webshare.io:1080
+
+engines:
+  - name: duckduckgo
+    disabled: false
+    weight: 1.5
+  - name: brave
+    disabled: false
+    weight: 1.5
+  - name: google
+    disabled: false
+    weight: 1.0
+  - name: wikipedia
+    disabled: false
+    weight: 1.2
+  - name: bing
+    disabled: true
+  - name: qwant
+    disabled: true
